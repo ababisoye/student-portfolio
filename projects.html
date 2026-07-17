@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Abisoye Shoyemi</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Primary">
+    <a href="index.html" class="brand"><span class="dot"></span> abisoye<strong>@</strong>portfolio</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="planner.html">Academic Planner</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">// Selected work</span>
+      <h1>Projects &amp; deployments</h1>
+      <p>A mix of cloud infrastructure builds and client web development work — each one shipped, tested, or currently in progress.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid grid-3">
+
+      <article class="card project-card reveal">
+        <img src="assets/project1.svg" alt="Diagram of S3 and CloudFront static site deployment">
+        <div class="project-body">
+          <h3>S3 + CloudFront Portfolio Deployment</h3>
+          <p>A static site deployed to S3 and served through CloudFront using the Origin Access Control (OAC) pattern for secure, cache-optimised delivery.</p>
+          <div class="tags">
+            <span class="tag">S3</span><span class="tag">CloudFront</span><span class="tag">IAM</span>
+          </div>
+          <div class="project-links">
+            <a href="https://dw1ebxw1rckko.cloudfront.net" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card project-card reveal">
+        <img src="assets/project2.svg" alt="Terminal output showing a Terraform plan and GitHub Actions run">
+        <div class="project-body">
+          <h3>Terraform + GitHub Actions CI/CD</h3>
+          <p>Converted a manual S3/CloudFront setup into a fully automated pipeline: Terraform plan/apply, OIDC-based AWS auth, S3 sync and automatic CloudFront cache invalidation on every push.</p>
+          <div class="tags">
+            <span class="tag">Terraform</span><span class="tag">GitHub Actions</span><span class="tag">OIDC</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" rel="noopener">Source ↗</a>
+            <a href="#" onclick="return false;" aria-disabled="true" style="color:var(--text-dim);">Live demo (private repo)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card project-card reveal">
+        <img src="assets/project3.svg" alt="Diagram of a 3-tier AWS VPC architecture with public and private subnets">
+        <div class="project-body">
+          <h3>3-Tier AWS Architecture</h3>
+          <p>A production-style VPC with public/private subnets, an Application Load Balancer, an Auto Scaling Group of EC2 instances, and a Multi-AZ RDS backend — provisioned with Terraform.</p>
+          <div class="tags">
+            <span class="tag">VPC</span><span class="tag">ALB</span><span class="tag">Auto Scaling</span><span class="tag">RDS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" rel="noopener">Source ↗</a>
+            <span class="tag" style="border-color:var(--accent);color:var(--accent);">In progress</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card project-card reveal">
+        <img src="assets/project4.svg" alt="Screenshot mockup of the Big River Properties and Logistics real estate website">
+        <div class="project-body">
+          <h3>Big River Properties &amp; Logistics</h3>
+          <p>A dark navy real estate website with property listings, a working contact form, and PHP-based email delivery through cPanel — built end-to-end for a Lagos-based client.</p>
+          <div class="tags">
+            <span class="tag">HTML/CSS/JS</span><span class="tag">PHP</span><span class="tag">cPanel</span>
+          </div>
+          <div class="project-links">
+            <a href="#" onclick="return false;">Live site ↗</a>
+            <a href="https://github.com/" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card project-card reveal">
+        <img src="assets/project1.svg" alt="Illustration representing the Standfit car rental booking platform">
+        <div class="project-body">
+          <h3>Standfit Car Rental &amp; Escort</h3>
+          <p>A premium jet-black-and-gold booking site with a three-step reservation flow, 3D SVG vehicle illustrations, and Naira-based pricing for a Lagos car rental business.</p>
+          <div class="tags">
+            <span class="tag">HTML/CSS/JS</span><span class="tag">Responsive</span>
+          </div>
+          <div class="project-links">
+            <a href="#" onclick="return false;">Live site ↗</a>
+            <a href="https://github.com/" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-note">© <span id="year"></span> Abisoye Ebenezer Shoyemi. Built for the MIVA Open University web technologies module.</div>
+    <ul class="footer-links mono">
+      <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

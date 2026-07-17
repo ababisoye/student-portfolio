@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121A2B"/>
+      <stop offset="100%" stop-color="#1B2740"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB454"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="160" cy="160" r="118" fill="none" stroke="url(#ring)" stroke-width="3" stroke-dasharray="6 8" opacity="0.6"/>
+  <!-- simple person silhouette -->
+  <circle cx="160" cy="128" r="46" fill="#26314A"/>
+  <path d="M70 268c8-56 46-88 90-88s82 32 90 88" fill="#26314A"/>
+  <circle cx="160" cy="128" r="46" fill="none" stroke="#5EEAD4" stroke-width="2" opacity="0.5"/>
+  <text x="160" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#5EEAD4">A.SHOYEMI</text>
+</svg>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic Planner | Abisoye Shoyemi</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Primary">
+    <a href="index.html" class="brand"><span class="dot"></span> abisoye<strong>@</strong>portfolio</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="planner.html" aria-current="page">Academic Planner</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">// Task management</span>
+      <h1>Academic Planner</h1>
+      <p>Add assignments, readings and deadlines, mark them off as you complete them, and clear out what's done. Your list is saved in this browser automatically.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+
+      <form id="taskForm" class="planner-form reveal" novalidate>
+        <div>
+          <label for="taskTitle" class="mono" style="font-size:.78rem;display:block;margin-bottom:.4rem;">Task</label>
+          <input type="text" id="taskTitle" placeholder="e.g. Submit VPC lab report" required>
+        </div>
+        <div>
+          <label for="taskDue" class="mono" style="font-size:.78rem;display:block;margin-bottom:.4rem;">Due date</label>
+          <input type="date" id="taskDue">
+        </div>
+        <div>
+          <label for="taskPriority" class="mono" style="font-size:.78rem;display:block;margin-bottom:.4rem;">Priority</label>
+          <select id="taskPriority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="align-self:end;">+ Add task</button>
+      </form>
+
+      <div class="planner-toolbar reveal">
+        <div class="filter-tabs" role="tablist" aria-label="Filter tasks">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="active">Active</button>
+          <button data-filter="completed">Completed</button>
+        </div>
+        <div class="mono" id="taskSummary" style="font-size:.8rem;color:var(--text-dim);">0 tasks</div>
+      </div>
+
+      <div id="taskList" class="task-list reveal" aria-live="polite">
+        <!-- tasks injected by planner.js -->
+      </div>
+
+      <div style="margin-top:1.5rem;">
+        <button id="clearCompleted" class="btn btn-ghost mono" style="font-size:.78rem;">Clear completed</button>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-note">© <span id="year"></span> Abisoye Ebenezer Shoyemi. Built for the MIVA Open University web technologies module.</div>
+    <ul class="footer-links mono">
+      <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/planner.js"></script>
+</body>
+</html>

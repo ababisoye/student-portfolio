@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Abisoye Shoyemi</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Primary">
+    <a href="index.html" class="brand"><span class="dot"></span> abisoye<strong>@</strong>portfolio</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="planner.html">Academic Planner</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">// Get in touch</span>
+      <h1>Contact</h1>
+      <p>Have a role, a collaboration, or a question about one of the projects? Send a message below.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap contact-grid">
+
+      <div class="reveal">
+        <form id="contactForm" novalidate>
+          <div class="field" id="field-name">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Your name">
+            <div class="error">Please enter your name.</div>
+          </div>
+
+          <div class="field" id="field-email">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+            <div class="error">Please enter a valid email address.</div>
+          </div>
+
+          <div class="field" id="field-phone">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Digits only, e.g. 07086681255">
+            <div class="error">Phone number should contain digits only.</div>
+          </div>
+
+          <div class="field" id="field-message">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="What would you like to say?"></textarea>
+            <div class="error">Please enter a message.</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+
+          <div id="formStatus" class="form-status" role="status"></div>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <div class="card">
+          <h3 style="margin-bottom:1.2rem;">Other ways to reach me</h3>
+
+          <div class="contact-info-item">
+            <div class="ic">✉️</div>
+            <div>
+              <div class="mono" style="font-size:.78rem;color:var(--text-dim);">Email</div>
+              <div>a.shoyemi2253@miva.edu.ng</div>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ic">📞</div>
+            <div>
+              <div class="mono" style="font-size:.78rem;color:var(--text-dim);">Phone</div>
+              <div>+234 708 668 1255</div>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ic">📍</div>
+            <div>
+              <div class="mono" style="font-size:.78rem;color:var(--text-dim);">Location</div>
+              <div>Lagos, Nigeria — open to remote roles</div>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ic">🔗</div>
+            <div>
+              <div class="mono" style="font-size:.78rem;color:var(--text-dim);">Elsewhere</div>
+              <div><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-note">© <span id="year"></span> Abisoye Ebenezer Shoyemi. Built for the MIVA Open University web technologies module.</div>
+    <ul class="footer-links mono">
+      <li><a href="https://github.com/ababisoye" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://linkedin.com/ababisoye" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
